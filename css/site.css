@@ -390,5 +390,12 @@ h3 { font-size: 1.28rem; }
   .mast .nav a { padding: .55rem .5rem; font-size: 1rem; }
 }
 
+/* small laptops and tablets: a narrower text column, so the words never sit on the books */
+@media (min-width: 901px) and (max-width: 1240px) {
+  .photo-hero .wrap > div:first-child { max-width: 34vw; }
+  .photo-hero { background-size: 74vw auto; background-position: right bottom; }
+  .photo-hero h1 { font-size: 2.1rem; }
+}
+
 /* light pictures, added when publishing */
 picture { display: contents; }
