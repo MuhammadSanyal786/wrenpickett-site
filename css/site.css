@@ -399,3 +399,4 @@ h3 { font-size: 1.28rem; }
 
 /* light pictures, added when publishing */
 picture { display: contents; }
+picture > source { display: none; }
